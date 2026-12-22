@@ -27,24 +27,213 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "ProfessionalService",
-  "name": "OffScript Labs",
-  "url": "https://www.offscriptlabs.co.uk/",
-  "logo": "https://www.offscriptlabs.co.uk/images/og-offscript-labs.png",
-  "image": "https://www.offscriptlabs.co.uk/images/og-offscript-labs.png",
-  "@id": "https://www.offscriptlabs.co.uk/#agency",
-  "address": {"@type": "PostalAddress", "addressLocality": "Cromer", "addressRegion": "Norfolk", "postalCode": "NR27", "addressCountry": "GB"},
-  "description": "Pay-once web design studio in Cromer, North Norfolk, building fast custom websites for independent local businesses with £0/month hosting for standard static sites and no compulsory retainers.",
-  "areaServed": ["Cromer", "Sheringham", "Holt", "North Walsham", "Aylsham", "Wells-next-the-Sea", "Fakenham", "Mundesley", "Stalham", "Norwich", "North Norfolk"],
-  "hasOfferCatalog": {
-    "@type": "OfferCatalog",
-    "name": "One-Off Website Packages",
-    "itemListElement": [
-      {"@type": "Offer", "name": "Starter Site", "price": "495", "priceCurrency": "GBP"},
-      {"@type": "Offer", "name": "Standard Brochure", "price": "895", "priceCurrency": "GBP"},
-      {"@type": "Offer", "name": "Growth & Interactive", "price": "1395", "priceCurrency": "GBP"}
-    ]
-  }
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.offscriptlabs.co.uk/#website",
+      "url": "https://www.offscriptlabs.co.uk/",
+      "name": "OffScript Labs",
+      "inLanguage": "en-GB",
+      "publisher": {
+        "@id": "https://www.offscriptlabs.co.uk/#agency"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.offscriptlabs.co.uk/#webpage",
+      "url": "https://www.offscriptlabs.co.uk/",
+      "name": "Web Design in Cromer & North Norfolk | Pay Once, £0 Hosting | OffScript Labs",
+      "isPartOf": {
+        "@id": "https://www.offscriptlabs.co.uk/#website"
+      },
+      "about": {
+        "@id": "https://www.offscriptlabs.co.uk/#agency"
+      },
+      "inLanguage": "en-GB"
+    },
+    {
+      "@type": "ProfessionalService",
+      "@id": "https://www.offscriptlabs.co.uk/#agency",
+      "name": "OffScript Labs",
+      "url": "https://www.offscriptlabs.co.uk/",
+      "logo": "https://www.offscriptlabs.co.uk/images/og-offscript-labs.png",
+      "image": "https://www.offscriptlabs.co.uk/images/og-offscript-labs.png",
+      "description": "Pay-once web design studio in Cromer, North Norfolk, building fast custom websites for independent local businesses with £0/month hosting for standard static sites and no compulsory retainers. Also NFC tap-to-review cards and Google Workspace referrals.",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Cromer",
+        "addressRegion": "Norfolk",
+        "postalCode": "NR27",
+        "addressCountry": "GB"
+      },
+      "areaServed": [
+        "Cromer",
+        "Sheringham",
+        "Holt",
+        "North Walsham",
+        "Aylsham",
+        "Wells-next-the-Sea",
+        "Fakenham",
+        "Mundesley",
+        "Stalham",
+        "Norwich",
+        "North Norfolk"
+      ],
+      "priceRange": "£495-£1,395+",
+      "sameAs": [
+        "https://www.instagram.com/offscriptlabs/",
+        "https://www.facebook.com/profile.php?id=61587701140172"
+      ],
+      "hasOfferCatalog": [
+        {
+          "@type": "OfferCatalog",
+          "name": "One-Off Website Packages",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "name": "Starter Site",
+              "price": "495",
+              "priceCurrency": "GBP",
+              "url": "https://www.offscriptlabs.co.uk/#packages"
+            },
+            {
+              "@type": "Offer",
+              "name": "Standard Brochure",
+              "price": "895",
+              "priceCurrency": "GBP",
+              "url": "https://www.offscriptlabs.co.uk/#packages"
+            },
+            {
+              "@type": "Offer",
+              "name": "Growth & Interactive",
+              "price": "1395",
+              "priceCurrency": "GBP",
+              "description": "From £1,395 one-off.",
+              "url": "https://www.offscriptlabs.co.uk/#packages"
+            },
+            {
+              "@type": "Offer",
+              "name": "Website updates",
+              "priceSpecification": {
+                "@type": "UnitPriceSpecification",
+                "price": "35",
+                "priceCurrency": "GBP",
+                "unitText": "hour"
+              },
+              "description": "Pay-as-you-go updates at £35/hour, or £25 for quick swaps. No compulsory retainer.",
+              "url": "https://www.offscriptlabs.co.uk/#packages"
+            }
+          ]
+        },
+        {
+          "@type": "OfferCatalog",
+          "name": "NFC Review Cards",
+          "url": "https://www.offscriptlabs.co.uk/nfc-review-cards.html",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "name": "NFC Review Card",
+              "price": "20",
+              "priceCurrency": "GBP",
+              "url": "https://www.offscriptlabs.co.uk/nfc-review-cards.html"
+            },
+            {
+              "@type": "Offer",
+              "name": "NFC Review Stand",
+              "price": "25",
+              "priceCurrency": "GBP",
+              "url": "https://www.offscriptlabs.co.uk/nfc-review-cards.html"
+            },
+            {
+              "@type": "Offer",
+              "name": "NFC with QR Code",
+              "price": "30",
+              "priceCurrency": "GBP",
+              "url": "https://www.offscriptlabs.co.uk/nfc-review-cards.html"
+            }
+          ]
+        },
+        {
+          "@type": "OfferCatalog",
+          "name": "Google Workspace Referrals",
+          "url": "https://www.offscriptlabs.co.uk/googlepartnership.html",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "name": "Google Workspace referral",
+              "description": "14-day free trial via the OffScript Labs referral link, with a 10% discount promo code available on request.",
+              "url": "https://www.offscriptlabs.co.uk/googlepartnership.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.offscriptlabs.co.uk/#faq",
+      "isPartOf": {
+        "@id": "https://www.offscriptlabs.co.uk/#website"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How can hosting really be £0 a month?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Standard business websites are static — fixed pages rather than a database-driven system — so they can be hosted on modern static infrastructure at no monthly cost. There is no server to maintain and no platform subscription. Your only regular cost is your domain name, typically ~£10–£15/year paid directly to your registrar."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What if I need to update text, menus or photos later?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Just ask. Updates are pay-as-you-go at £35/hour, or £25 for quick swaps like a menu change or new photos. There is no compulsory retainer — you only pay when you actually need something changed."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is it secure without WordPress updates?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A static site has no database, no plugins and no admin login for attackers to target, which removes the most common ways small business websites get compromised. SSL encryption is included as standard."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I actually own my website?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. The site is built for you, your domain is registered in your name, and there is no lock-in keeping you tied to us. If you ever want to move on, you take your website with you."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are there any other costs?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "For a standard static site: the one-off package price, then your domain at ~£10–£15/year. If you later want tools that need payments, databases or third-party services, those may carry their own costs — always agreed with you in advance, never added quietly."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What happens if I want to leave?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You can. There is no contract tying you in and no exit fee. Your domain and website are yours, so another provider can pick things up whenever you choose."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long does a website take?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It depends on the package and how quickly content comes together, but most brochure sites move from first chat to launch in a matter of weeks. You will get a clear timescale with your fixed quote."
+          }
+        }
+      ]
+    }
+  ]
 }
 </script>
 </head>
