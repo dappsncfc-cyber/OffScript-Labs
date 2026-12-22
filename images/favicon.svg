@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>OffScript Labs</title>
+<rect width="64" height="64" rx="14" fill="#060d10"/>
+<g fill="none" stroke="#2fe0c4" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M25 10h14"/>
+<path d="M27.5 10v13L15 47a4 4 0 0 0 3.6 6h26.8A4 4 0 0 0 49 47L36.5 23V10"/>
+<path d="M21 40h22" stroke-width="2.6"/>
+</g>
+<circle cx="29" cy="46" r="2.2" fill="none" stroke="#2fe0c4" stroke-width="2"/>
+<circle cx="36" cy="43" r="1.6" fill="none" stroke="#2fe0c4" stroke-width="2"/>
+</svg>
