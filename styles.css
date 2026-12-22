@@ -60,7 +60,7 @@ section{padding:104px 0}
 .light{background:var(--paper);color:var(--dark-text)}
 .light .section-head p{color:var(--dark-muted)}
 .light .eyebrow{color:var(--teal-deep)}
-.work-grid{display:grid;grid-template-columns:1fr 1fr;gap:30px}
+.work-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
 .work-card{background:#fff;border:1px solid #e6e0d2;border-radius:var(--radius);overflow:hidden;text-decoration:none;transition:transform .25s,box-shadow .25s}
 .work-card:hover{transform:translateY(-6px);box-shadow:0 30px 60px rgba(18,33,31,.14)}
 .work-card .thumb{aspect-ratio:16/10;overflow:hidden;background:var(--panel)}
