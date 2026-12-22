@@ -1,406 +1,120 @@
 <!DOCTYPE html>
-<html lang="en-GB" class="scroll-smooth">
+<html lang="en-GB">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>OffScript Labs | Google Workspace Partnership</title>
-    <meta property="og:url" content="https://www.offscriptlabs.co.uk/googlepartnership.html">
-    <link rel="canonical" href="https://www.offscriptlabs.co.uk/googlepartnership.html">
-    <meta name="description" content="Google Workspace for small Norfolk businesses — professional email and tools, set up with help from OffScript Labs in Cromer.">
-    
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script src="https://cdn.jsdelivr.net/npm/lucide@0.263.0/dist/umd/lucide.min.js"></script>
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght=400;500;600;700;800&family=Inter:wght=300;400;500;600;700&display=swap" rel="stylesheet">
-
-    <style>
-        :root {
-            --lab-teal: #0d9488;
-            --lab-teal-light: #14b8a6;
-        }
-        body { 
-            font-family: 'Inter', sans-serif; 
-            background-color: #f8fafc;
-            color: #1e293b;
-            overflow-x: hidden; 
-        }
-        h1, h2, h3, h4, .font-display { font-family: 'Plus Jakarta Sans', sans-serif; }
-        
-        section {
-            scroll-margin-top: 120px;
-        }
-        
-        .bright-grid-bg {
-            background-image: radial-gradient(#cbd5e1 1px, transparent 1px);
-            background-size: 28px 28px;
-            opacity: 0.4;
-        }
-
-        .glass-card-light {
-            background: rgba(255, 255, 255, 0.85);
-            backdrop-filter: blur(16px);
-            border: 1px solid rgba(226, 232, 240, 0.8);
-            box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.05);
-        }
-
-        .gradient-text-bright {
-            background: linear-gradient(135deg, #0d9488 0%, #2563eb 50%, #4f46e5 100%);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-            padding-right: 0.1em;
-            display: inline-block;
-        }
-
-        @keyframes blob-float {
-            0%, 100% { transform: translate(-50%, -50%) scale(1); }
-            50% { transform: translate(-48%, -52%) scale(1.08); }
-        }
-
-        .blob-float {
-            animation: blob-float 12s ease-in-out infinite;
-        }
-
-        .btn-primary {
-            background: linear-gradient(135deg, #0d9488 0%, #0f766e 100%);
-            color: #ffffff;
-            box-shadow: 0 10px 25px -5px rgba(13, 148, 136, 0.35);
-            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-        }
-        .btn-primary:hover {
-            transform: translateY(-2px);
-            box-shadow: 0 15px 30px -5px rgba(13, 148, 136, 0.5);
-            background: linear-gradient(135deg, #0f766e 0%, #115e59 100%);
-        }
-
-        #mobile-menu.hidden { display: none; }
-        strong { color: #0f172a; font-weight: 700; }
-
-        .tilt-card {
-            will-change: transform;
-            transition: transform 0.15s ease-out, box-shadow 0.3s ease;
-        }
-        .tilt-reset {
-            transition: transform 0.6s cubic-bezier(0.2, 0.8, 0.2, 1) !important;
-        }
-        
-        @keyframes ticker-scroll {
-            0% { transform: translateX(0); }
-            100% { transform: translateX(-50%); }
-        }
-        .global-ticker-container {
-            display: flex;
-            width: max-content;
-            animation: ticker-scroll 25s linear infinite;
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Google Workspace Referral — 14-Day Trial &amp; 10% Discount | OffScript Labs</title>
+<link rel="canonical" href="https://www.offscriptlabs.co.uk/googlepartnership.html">
+<meta name="description" content="Sign up for Google Workspace through the OffScript Labs referral link for a 14-day free trial, and contact us for an exclusive 10% discount promo code.">
+<meta property="og:title" content="Google Workspace Referral | OffScript Labs">
+<meta property="og:description" content="Claim a 10% discount code plus 14-day free trial of Google Workspace through our referral link.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_GB">
+<meta property="og:url" content="https://www.offscriptlabs.co.uk/googlepartnership.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
 </head>
-<body class="relative bg-slate-50 text-slate-800 antialiased selection:bg-teal-100 selection:text-teal-900">
+<body>
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="index.html">OffScript<span>Labs</span></a>
+    <button class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="nav-links">Menu</button>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="index.html#work">Work</a></li>
+      <li><a href="index.html#packages">Packages</a></li>
+      <li><a href="nfc-review-cards.html">NFC Cards</a></li>
+      <li><a href="googlepartnership.html">Google Workspace</a></li>
+      <li><a class="btn btn-primary nav-cta" href="index.html#contact">Start a project</a></li>
+    </ul>
+  </div>
+</header>
 
-    <div class="fixed inset-0 bright-grid-bg pointer-events-none z-0"></div>
-
-    <!-- Announcement Bar -->
-    <div id="exclusivity-bar" class="fixed top-0 left-0 w-full h-8 md:h-10 z-[60] bg-teal-900 text-white border-b border-teal-800 flex items-center backdrop-blur-md overflow-hidden shadow-sm">
-        <div class="global-ticker-container whitespace-nowrap flex items-center">
-            <div class="flex items-center gap-6 text-[10px] md:text-xs uppercase tracking-wider md:tracking-widest font-semibold px-4 text-teal-100">
-                <span class="relative flex h-2 w-2 md:h-2.5 md:w-2.5 flex-shrink-0">
-                    <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-teal-300 opacity-75"></span>
-                    <span class="relative inline-flex rounded-full h-2 w-2 md:h-2.5 md:w-2.5 bg-teal-400"></span>
-                </span>
-                <span><strong class="text-white">Exclusive Offer:</strong> Claim a 10% discount code plus 14-day free trial of Google Workspace.</span>
-                <span class="text-teal-700">&bull;</span>
-            </div>
-            <div class="flex items-center gap-6 text-[10px] md:text-xs uppercase tracking-wider md:tracking-widest font-semibold px-4 text-teal-100" aria-hidden="true">
-                <span class="relative flex h-2 w-2 md:h-2.5 md:w-2.5 flex-shrink-0">
-                    <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-teal-300 opacity-75"></span>
-                    <span class="relative inline-flex rounded-full h-2 w-2 md:h-2.5 md:w-2.5 bg-teal-400"></span>
-                </span>
-                <span><strong class="text-white">Exclusive Offer:</strong> Claim a 10% discount code plus 14-day free trial of Google Workspace.</span>
-                <span class="text-teal-700">&bull;</span>
-            </div>
-        </div>
+<main>
+<section class="page-hero">
+  <div class="wrap">
+    <p class="eyebrow">Google Workspace referral</p>
+    <h1>Professional email and tools for your business</h1>
+    <p class="lede">Sign up using our referral link for a 14-day free trial of Google Workspace. Contact us for an exclusive 10% discount promo code.</p>
+    <div class="hero-ctas">
+      <a class="btn btn-primary" href="https://referworkspace.app.goo.gl/bRgQ" target="_blank" rel="noopener noreferrer sponsored">Launch 14-day free trial</a>
+      <button class="btn btn-ghost" id="discount-btn" type="button">Request 10% discount code</button>
     </div>
-
-    <!-- Navigation -->
-    <nav id="main-nav" class="fixed top-8 md:top-10 w-full z-50 px-4 md:px-6 py-4 transition-all duration-300">
-        <div class="max-w-7xl mx-auto glass-card-light rounded-2xl px-6 py-3 flex items-center justify-between relative shadow-sm border border-slate-200/80 bg-white/90">
-            <a href="index.html" class="flex items-center gap-3 group cursor-pointer transition-opacity hover:opacity-80 text-slate-900" aria-label="OffScript Labs Home">
-                <svg width="34" height="34" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <path d="M40 10H60V25L75 80C78 90 70 95 50 95C30 95 22 90 25 80L40 25V10Z" stroke="#0d9488" stroke-width="5" stroke-linejoin="round"/>
-                    <path d="M30 65C40 60 50 70 70 65" stroke="#0d9488" stroke-width="3" stroke-opacity="0.6"/>
-                    <circle cx="50" cy="45" r="4" fill="#0d9488"/>
-                </svg>
-                <div class="flex flex-col leading-none">
-                    <span class="text-xl font-extrabold tracking-tighter uppercase text-slate-900">OffScript</span>
-                    <span class="text-[9px] uppercase tracking-[0.35em] text-teal-600 font-bold">Labs</span>
-                </div>
-            </a>
-
-            <div class="hidden md:flex items-center gap-8 text-[11px] uppercase font-bold tracking-wider text-slate-600">
-                <a href="index.html" class="hover:text-teal-600 transition">Home</a>
-                <a href="#overview" class="hover:text-teal-600 transition">Overview</a>
-                <a href="#highlights" class="hover:text-teal-600 transition">Highlights</a>
-                <a href="photography.html" class="hover:text-teal-600 transition">Photography</a>
-                <a href="#onboarding" class="btn-primary px-5 py-2.5 rounded-xl font-bold uppercase tracking-wider">Get Trial Link</a>
-            </div>
-
-            <button onclick="window.toggleMobileMenu()" class="md:hidden text-teal-700 p-2 focus:outline-none" aria-label="Toggle mobile menu">
-                <svg id="menu-icon" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
-                </svg>
-            </button>
-
-            <div id="mobile-menu" class="hidden absolute top-full left-0 right-0 mt-3 p-6 glass-card-light rounded-2xl md:hidden shadow-xl border border-slate-200 bg-white">
-                <div class="flex flex-col gap-4 text-center">
-                    <a href="index.html" onclick="window.toggleMobileMenu()" class="block text-xs uppercase font-bold tracking-widest text-slate-700 py-2 hover:text-teal-600">Home</a>
-                    <a href="#overview" onclick="window.toggleMobileMenu()" class="block text-xs uppercase font-bold tracking-widest text-slate-700 py-2 hover:text-teal-600">Overview</a>
-                    <a href="#highlights" onclick="window.toggleMobileMenu()" class="block text-xs uppercase font-bold tracking-widest text-slate-700 py-2 hover:text-teal-600">Highlights</a>
-                    <a href="photography.html" onclick="window.toggleMobileMenu()" class="block text-xs uppercase font-bold tracking-widest text-slate-700 py-2 hover:text-teal-600">Photography</a>
-                    <div class="px-2 pt-2">
-                        <a href="#onboarding" onclick="window.toggleMobileMenu()" class="inline-block w-full btn-primary text-center px-8 py-3.5 rounded-xl font-bold text-xs uppercase tracking-widest">GET TRIAL LINK</a>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </nav>
-
-    <!-- Overview -->
-    <section id="overview" class="relative pt-40 md:pt-48 pb-20 px-6 text-center overflow-hidden bg-gradient-to-b from-teal-50/40 via-slate-50 to-white">
-        <div class="max-w-4xl mx-auto relative z-10 flex flex-col items-center">
-            <span class="text-teal-600 text-xs font-bold uppercase tracking-widest mb-3 block">Cloud Productivity Suite Integration</span>
-            <h1 class="text-4xl sm:text-6xl font-extrabold uppercase tracking-tight text-slate-900 mb-6">
-                What is Google&nbsp;Workspace?
-            </h1>
-            <p class="max-w-2xl mx-auto text-slate-600 text-base md:text-lg mb-8 font-normal leading-relaxed">
-                Google Workspace is a cloud-based productivity suite that helps teams communicate, collaborate, and get things done from anywhere and on any device.
-            </p>
-            
-            <div class="mb-8 w-full max-w-[260px] flex justify-center">
-                <a href="https://referworkspace.app.goo.gl/bRgQ" class="block transition-transform duration-300 hover:scale-105">
-                    <img src="https://storage.googleapis.com/referworkspace-asset/img/digitalbuttons/digital_button_en.png" alt="Get Started with Google Workspace" class="w-full h-auto shadow-md rounded-lg" />
-                </a>
-            </div>
-
-            <div class="flex flex-col sm:flex-row gap-4 justify-center items-center text-xs font-bold tracking-wider uppercase">
-                <a href="https://www.youtube.com/c/googleworkspace" target="_blank" rel="noopener noreferrer" class="bg-white border border-slate-300 text-slate-800 px-6 py-3.5 rounded-xl hover:bg-slate-100 transition flex items-center gap-2 shadow-sm">
-                    <i data-lucide="video" class="w-4 h-4 text-teal-600"></i> Watch a video
-                </a>
-                <a href="https://referworkspace.app.goo.gl/one-pager" target="_blank" rel="noopener noreferrer" class="bg-white border border-slate-300 text-slate-800 px-6 py-3.5 rounded-xl hover:bg-slate-100 transition flex items-center gap-2 shadow-sm">
-                    <i data-lucide="info" class="w-4 h-4 text-teal-600"></i> Find out more
-                </a>
-            </div>
-        </div>
-        <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[400px] md:w-[600px] h-[400px] md:h-[600px] bg-teal-200/30 rounded-full blur-[100px] -z-10 blob-float pointer-events-none"></div>
-    </section>
-
-    <!-- Highlights -->
-    <section id="highlights" class="py-20 px-6 border-y border-slate-200 relative bg-white">
-        <div class="max-w-6xl mx-auto">
-            <div class="text-center mb-16">
-                <span class="text-teal-600 text-xs font-bold uppercase tracking-widest mb-2 block">Core Highlights Bundle</span>
-                <h2 class="text-3xl md:text-5xl font-extrabold tracking-tight uppercase text-slate-900">Why Modern Workspaces Choose Google</h2>
-            </div>
-
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-                
-                <div class="tilt-card bg-slate-50 border border-slate-200 hover:border-teal-400 p-8 rounded-3xl flex flex-col justify-between hover:shadow-xl transition-all h-full" data-scale="1.02">
-                    <div class="space-y-5">
-                        <div class="w-12 h-12 bg-teal-100 rounded-2xl flex items-center justify-center text-teal-700">
-                            <i data-lucide="mail" class="w-6 h-6"></i>
-                        </div>
-                        <h3 class="text-xl font-bold uppercase tracking-tight text-slate-900">Professional Business Email</h3>
-                        <p class="text-slate-600 text-sm leading-relaxed font-normal">
-                            Build immediate trust with custom email addresses (you@yourcompany.com) powered by Gmail's secure infrastructure.
-                        </p>
-                    </div>
-                </div>
-
-                <div class="tilt-card bg-slate-50 border border-slate-200 hover:border-teal-400 p-8 rounded-3xl flex flex-col justify-between hover:shadow-xl transition-all h-full" data-scale="1.02">
-                    <div class="space-y-5">
-                        <div class="w-12 h-12 bg-teal-100 rounded-2xl flex items-center justify-center text-teal-700">
-                            <i data-lucide="smartphone" class="w-6 h-6"></i>
-                        </div>
-                        <h3 class="text-xl font-bold uppercase tracking-tight text-slate-900">Universal Access Everywhere</h3>
-                        <p class="text-slate-600 text-sm leading-relaxed font-normal">
-                            Access docs, calendars, and team chats seamlessly across desktop, phone, or tablet with automatic cloud syncing.
-                        </p>
-                    </div>
-                </div>
-
-                <div class="tilt-card bg-slate-50 border border-slate-200 hover:border-teal-400 p-8 rounded-3xl flex flex-col justify-between hover:shadow-xl transition-all h-full" data-scale="1.02">
-                    <div class="space-y-5">
-                        <div class="w-12 h-12 bg-teal-100 rounded-2xl flex items-center justify-center text-teal-700">
-                            <i data-lucide="sliders" class="w-6 h-6"></i>
-                        </div>
-                        <h3 class="text-xl font-bold uppercase tracking-tight text-slate-900">Enterprise Admin Tools</h3>
-                        <p class="text-slate-600 text-sm leading-relaxed font-normal">
-                            Manage user accounts, security policies, device access, and file permissions effortlessly from a central console.
-                        </p>
-                    </div>
-                </div>
-
-            </div>
-        </div>
-    </section>
-
-    <!-- Onboarding / Activation -->
-    <section id="onboarding" class="py-24 px-6 relative bg-slate-50">
-        <div class="max-w-3xl mx-auto bg-white p-8 md:p-12 rounded-3xl border border-teal-200 text-center shadow-xl relative overflow-hidden">
-            <div class="max-w-2xl mx-auto space-y-6 relative z-10">
-                <span class="text-teal-600 text-xs font-bold uppercase tracking-widest mb-1 block">Free Trial Activation</span>
-                <h2 class="text-3xl md:text-5xl font-extrabold tracking-tight uppercase text-slate-900">
-                    Activate Your Google Workspace Trial
-                </h2>
-                
-                <p class="text-slate-600 text-sm md:text-base font-normal leading-relaxed">
-                    Sign up using our referral link <a class="text-teal-700 font-bold underline underline-offset-4" href="https://referworkspace.app.goo.gl/bRgQ">https://referworkspace.app.goo.gl/bRgQ</a> for a 14-day free trial. Contact us for an exclusive 10% discount promo code.
-                </p>
-                
-                <div class="pt-4 flex flex-col sm:flex-row gap-4 justify-center">
-                    <a href="https://referworkspace.app.goo.gl/bRgQ" target="_blank" rel="noopener noreferrer" class="btn-primary px-8 py-4 rounded-xl text-xs font-bold tracking-widest uppercase text-center shadow-lg">
-                        Launch 14-Day Free Trial
-                    </a>
-                    <button onclick="window.transmitDiscountQuery()" class="bg-white border border-slate-300 text-slate-800 font-bold px-8 py-4 rounded-xl hover:bg-slate-100 transition text-xs tracking-widest uppercase text-center shadow-sm">
-                        Request 10% Discount Code
-                    </button>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Footer -->
-    <footer class="py-16 bg-slate-900 text-slate-300 text-center px-6 relative z-10 border-t border-slate-800">
-        <div class="flex items-center justify-center gap-3 mb-6 text-white">
-            <svg width="28" height="28" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <path d="M40 10H60V25L75 80C78 90 70 95 50 95C30 95 22 90 25 80L40 25V10Z" stroke="#0d9488" stroke-width="6" stroke-linejoin="round"/>
-            </svg>
-            <span class="text-xs uppercase tracking-[0.4em] font-extrabold text-slate-200">OffScript Labs &copy; 2026</span>
-        </div>
-        
-        <p class="text-slate-400 text-sm max-w-md mx-auto font-normal leading-relaxed mb-6">
-            Google Workspace integration and cloud digital strategy for North Norfolk businesses.
-        </p>
-
-        <div class="text-xs text-slate-500 max-w-lg mx-auto mb-6 font-mono">
-            OffScript Labs • Cromer, Norfolk, UK
-        </div>
-
-        <div class="flex items-center justify-center gap-6 mb-8">
-            <a href="https://www.facebook.com/profile.php?id=61587701140172" target="_blank" rel="noopener noreferrer" class="text-slate-400 hover:text-teal-400 transition-colors" aria-label="Facebook">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
-            </a>
-            <a href="https://www.instagram.com/offscriptlabs/" target="_blank" rel="noopener noreferrer" class="text-slate-400 hover:text-teal-400 transition-colors" aria-label="Instagram">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
-            </a>
-        </div>
-
-        <div class="flex flex-wrap justify-center items-center gap-4 text-xs font-semibold uppercase tracking-wider text-slate-400">
-            <a href="#" onclick="window.openPrivacy(); return false;" class="hover:text-teal-400 transition underline underline-offset-4 decoration-slate-700">Privacy Policy</a>
-            <span class="text-slate-700 hidden sm:inline">•</span>
-            <a href="#" onclick="window.openTerms(); return false;" class="hover:text-teal-400 transition underline underline-offset-4 decoration-slate-700">Terms of Service</a>
-            <span class="text-slate-700 hidden sm:inline">•</span>
-            <a href="#" onclick="window.openCookie(); return false;" class="hover:text-teal-400 transition underline underline-offset-4 decoration-slate-700">Cookie Policy</a>
-        </div>
-    </footer>
-
-    <!-- Policy Modals -->
-    <div id="privacy-modal" class="fixed inset-0 z-[80] hidden bg-slate-900/60 backdrop-blur-md items-center justify-center p-4 text-center">
-        <div class="bg-white w-full max-w-3xl max-h-[85vh] rounded-3xl border border-slate-200 shadow-2xl flex flex-col text-left">
-            <div class="p-6 border-b border-slate-200 flex justify-between items-center bg-slate-50 rounded-t-3xl">
-                <h2 class="text-xl font-bold tracking-tight uppercase text-slate-900">Privacy Policy</h2>
-                <button onclick="window.closePrivacy()" class="text-slate-400 hover:text-slate-800 transition bg-white p-2 rounded-full border border-slate-200"><svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg></button>
-            </div>
-            <div class="p-6 md:p-8 overflow-y-auto policy-scroll text-sm text-slate-600 space-y-5 leading-relaxed">
-                <p><strong>Effective Date:</strong> March 2026<br><strong>Data Controller:</strong> OffScript Labs (Cromer, North Norfolk, UK)</p>
-                <p>We process basic enquiry details to fulfill Workspace trial and setup requests.</p>
-            </div>
-            <div class="p-4 border-t border-slate-200 bg-slate-50 rounded-b-3xl text-center"><button onclick="window.closePrivacy()" class="btn-primary px-8 py-2.5 rounded-xl text-xs uppercase font-bold tracking-wider">Close</button></div>
-        </div>
+    <div class="disclosure">
+      <b>Referral disclosure:</b> the trial link above is our Google Workspace referral link. If you sign up through it, Google may reward OffScript Labs, and you can request a 10% discount promo code from us. The price you pay Google is not increased by using our link. Google Workspace is provided by Google under Google's own terms.
     </div>
+  </div>
+</section>
 
-    <div id="terms-modal" class="fixed inset-0 z-[80] hidden bg-slate-900/60 backdrop-blur-md items-center justify-center p-4 text-center">
-        <div class="bg-white w-full max-w-3xl max-h-[85vh] rounded-3xl border border-slate-200 shadow-2xl flex flex-col text-left">
-            <div class="p-6 border-b border-slate-200 flex justify-between items-center bg-slate-50 rounded-t-3xl">
-                <h2 class="text-xl font-bold tracking-tight uppercase text-slate-900">Terms of Service</h2>
-                <button onclick="window.closeTerms()" class="text-slate-400 hover:text-slate-800 transition bg-white p-2 rounded-full border border-slate-200"><svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg></button>
-            </div>
-            <div class="p-6 md:p-8 overflow-y-auto policy-scroll text-sm text-slate-600 space-y-5 leading-relaxed">
-                <p><strong>Effective Date:</strong> March 2026<br><strong>Business Type:</strong> Business-to-Business (B2B)</p>
-                <p>Google Workspace licenses are subject to Google official terms of service.</p>
-            </div>
-            <div class="p-4 border-t border-slate-200 bg-slate-50 rounded-b-3xl text-center"><button onclick="window.closeTerms()" class="btn-primary px-8 py-2.5 rounded-xl text-xs uppercase font-bold tracking-wider">Close</button></div>
-        </div>
+<section class="light">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Why Google Workspace</p>
+      <h2>The toolkit behind a tidy small business</h2>
+      <p>One account for the everyday essentials, on your own business domain.</p>
     </div>
-
-    <div id="cookie-modal" class="fixed inset-0 z-[80] hidden bg-slate-900/60 backdrop-blur-md items-center justify-center p-4 text-center">
-        <div class="bg-white w-full max-w-3xl max-h-[85vh] rounded-3xl border border-slate-200 shadow-2xl flex flex-col text-left">
-            <div class="p-6 border-b border-slate-200 flex justify-between items-center bg-slate-50 rounded-t-3xl">
-                <h2 class="text-xl font-bold tracking-tight uppercase text-slate-900">Cookie Policy</h2>
-                <button onclick="window.closeCookie()" class="text-slate-400 hover:text-slate-800 transition bg-white p-2 rounded-full border border-slate-200"><svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg></button>
-            </div>
-            <div class="p-6 md:p-8 overflow-y-auto policy-scroll text-sm text-slate-600 space-y-5 leading-relaxed">
-                <p><strong>Effective Date:</strong> March 2026</p>
-                <p>We do not use tracking or profiling cookies on this site.</p>
-            </div>
-            <div class="p-4 border-t border-slate-200 bg-slate-50 rounded-b-3xl text-center"><button onclick="window.closeCookie()" class="btn-primary px-8 py-2.5 rounded-xl text-xs uppercase font-bold tracking-wider">Close</button></div>
-        </div>
+    <div class="steps">
+      <div class="step">
+        <p class="num">01</p>
+        <h3>Professional business email</h3>
+        <p>Email addresses on your own domain — the difference between a hobby inbox and a business customers trust.</p>
+      </div>
+      <div class="step">
+        <p class="num">02</p>
+        <h3>Drive, Docs &amp; Sheets</h3>
+        <p>Files, documents and spreadsheets stored safely in the cloud and easy to share with your team.</p>
+      </div>
+      <div class="step">
+        <p class="num">03</p>
+        <h3>Calendar &amp; Meet</h3>
+        <p>Shared calendars, bookings and video calls that keep a busy local business organised.</p>
+      </div>
     </div>
+    <p style="margin-top:44px">
+      <a class="btn btn-dark" href="https://referworkspace.app.goo.gl/bRgQ" target="_blank" rel="noopener noreferrer sponsored">Start your 14-day free trial</a>
+    </p>
+    <p style="margin-top:18px;color:var(--dark-muted);font-size:.94rem">Want a hand setting it up alongside a new website? <a href="index.html#contact" style="font-weight:700">Talk to us first</a>.</p>
+  </div>
+</section>
+</main>
 
-    <script>
-        window.toggleMobileMenu = function() {
-            document.getElementById('mobile-menu').classList.toggle('hidden');
-        };
-
-        window.addEventListener('scroll', () => {
-            const nav = document.getElementById('main-nav');
-            if (window.scrollY > 20) {
-                nav.classList.add('py-2', 'shadow-md');
-                nav.classList.remove('py-4');
-            } else {
-                nav.classList.remove('py-2', 'shadow-md');
-                nav.classList.add('py-4');
-            }
-        });
-
-        window.transmitDiscountQuery = function() {
-            const subject = "Exclusive Google Workspace Discount Enquiry";
-            const body = "Hi OffScript Labs,\n\nI have initiated my 14-day Google Workspace trial setup using your link.\n\nPlease send me my exclusive registration discount code.\n\nBest regards,";
-            window.location.href = `mailto:offscriptlabsuk@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
-        };
-
-        function initTiltEffect() {
-            if (window.matchMedia("(pointer: coarse)").matches) return;
-            const tiltCards = document.querySelectorAll('.tilt-card');
-            tiltCards.forEach(card => {
-                card.addEventListener('mouseenter', () => card.classList.remove('tilt-reset'));
-                card.addEventListener('mousemove', (e) => {
-                    const rect = card.getBoundingClientRect();
-                    const rotateX = ((e.clientY - rect.top - (rect.height / 2)) / (rect.height / 2)) * -5;
-                    const rotateY = ((e.clientX - rect.left - (rect.width / 2)) / (rect.width / 2)) * 5;
-                    card.style.transform = `perspective(1000px) scale(1.02) rotateX(${rotateX}deg) rotateY(${rotateY}deg)`;
-                });
-                card.addEventListener('mouseleave', () => {
-                    card.classList.add('tilt-reset');
-                    card.style.transform = `perspective(1000px) scale(1) rotateX(0deg) rotateY(0deg)`;
-                });
-            });
-        }
-
-        document.addEventListener("DOMContentLoaded", () => {
-            if (typeof lucide !== 'undefined') lucide.createIcons();
-            initTiltEffect();
-        });
-
-        window.openPrivacy = function() { document.getElementById('privacy-modal').classList.replace('hidden', 'flex'); document.body.style.overflow = 'hidden'; };
-        window.closePrivacy = function() { document.getElementById('privacy-modal').classList.replace('flex', 'hidden'); document.body.style.overflow = 'auto'; };
-        window.openTerms = function() { document.getElementById('terms-modal').classList.replace('hidden', 'flex'); document.body.style.overflow = 'hidden'; };
-        window.closeTerms = function() { document.getElementById('terms-modal').classList.replace('flex', 'hidden'); document.body.style.overflow = 'auto'; };
-        window.openCookie = function() { document.getElementById('cookie-modal').classList.replace('hidden', 'flex'); document.body.style.overflow = 'hidden'; };
-        window.closeCookie = function() { document.getElementById('cookie-modal').classList.replace('flex', 'hidden'); document.body.style.overflow = 'auto'; };
-
-        window.onclick = function(e) {
-            if (e.target == document.getElementById('privacy-modal')) window.closePrivacy();
-            else if (e.target == document.getElementById('terms-modal')) window.closeTerms();
-            else if (e.target == document.getElementById('cookie-modal')) window.closeCookie();
-        };
-    </script>
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="index.html">OffScript<span>Labs</span></a>
+        <p>Pay-once websites for independent businesses in Cromer and North Norfolk. No compulsory retainers, no lock-in.</p>
+      </div>
+      <ul class="footer-links">
+        <li><a href="index.html#work">Work</a></li>
+        <li><a href="index.html#packages">Packages</a></li>
+        <li><a href="nfc-review-cards.html">NFC Cards</a></li>
+        <li><a href="googlepartnership.html">Google Workspace</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+        <li><a href="https://www.facebook.com/profile.php?id=61587701140172" target="_blank" rel="noopener noreferrer">Facebook</a></li>
+        <li><a href="https://www.instagram.com/offscriptlabs/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+      </ul>
+    </div>
+    <div class="footer-base">
+      <span>© OffScript Labs · Cromer, North Norfolk</span>
+      <span>Google Workspace is a service of Google; referral terms are set by Google.</span>
+    </div>
+  </div>
+</footer>
+<script>
+(function(){
+  var menuBtn=document.getElementById('menu-btn'), nav=document.getElementById('nav-links');
+  menuBtn.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded',open?'true':'false');
+  });
+  document.getElementById('discount-btn').addEventListener('click',function(){
+    var subject="Exclusive Google Workspace Discount Code Enquiry";
+    var body="Hi OffScript Labs,\n\nI have initiated my 14-day Google Workspace trial setup using your link.\n\nPlease send me my exclusive registration discount code.\n\nBest regards,";
+    window.location.href="mailto:offscriptlabsuk@gmail.com?subject="+encodeURIComponent(subject)+"&body="+encodeURIComponent(body);
+  });
+})();
+</script>
 </body>
 </html>
