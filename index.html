@@ -617,6 +617,8 @@
     var formData={
       "_subject":"Website Enquiry: "+document.getElementById('contact-business').value,
       "_replyto":document.getElementById('contact-email').value,
+      "_template":"table",
+      "_captcha":"false",
       "Selected Tier":document.getElementById('contact-package').value,
       "Full Name":document.getElementById('contact-name').value,
       "Business Name":document.getElementById('contact-business').value,
@@ -625,12 +627,21 @@
       "Notes":document.getElementById('contact-notes').value
     };
     try{
-      var emailPromise=fetch("https://formsubmit.co/ajax/dappsncfc@gmail.com",{
-        method:"POST",headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(formData)
-      });
+      var emailError=null;
+      try{
+        var emailResponse=await fetch("https://formsubmit.co/ajax/offscriptlabsuk@gmail.com",{
+          method:"POST",headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(formData)
+        });
+        var emailResult=await emailResponse.json().catch(function(){return null;});
+        if(!emailResponse.ok||!emailResult||String(emailResult.success)!=="true"){
+          emailError=new Error(emailResult&&emailResult.message?emailResult.message:"Email submission failed");
+        }
+      }catch(fetchErr){ emailError=fetchErr; }
       var encodedUrl="aHR0cHM6Ly9zY3JpcHQuZ29vZ2xlLmNvbS9tYWNyb3Mvcy9BS2Z5Y2J4Mjg0aDVOUGR4Umw0Wi1rZ21xNmhMb09HdzNNVmJtODRDWVpxZTlJdE5QLTRTSDF6X1JiRkdrOUVSX2FHU2UzWUIvZXhlYw==";
-      var sheetPromise=fetch(atob(encodedUrl),{method:"POST",mode:"no-cors",headers:{"Content-Type":"text/plain"},body:JSON.stringify(formData)});
-      await Promise.all([emailPromise,sheetPromise]);
+      try{
+        await fetch(atob(encodedUrl),{method:"POST",mode:"no-cors",headers:{"Content-Type":"text/plain"},body:JSON.stringify(formData)});
+      }catch(sheetErr){}
+      if(emailError) throw emailError;
       status.className='form-status ok';
       status.textContent='Enquiry sent — thank you. We will reply within one working day.';
       form.reset();
