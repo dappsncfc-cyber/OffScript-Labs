@@ -629,11 +629,21 @@
     try{
       var emailError=null;
       try{
-        var emailResponse=await fetch("https://formsubmit.co/ajax/offscriptlabsuk@gmail.com",{
-          method:"POST",headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(formData)
+        var emailData=Object.assign({},formData,{
+          "access_key":"89c9f5eb-e9d8-4732-8ce0-1752ef3ab479",
+          "subject":formData["_subject"],
+          "replyto":formData["_replyto"],
+          "from_name":document.getElementById('contact-name').value
+        });
+        delete emailData["_subject"];
+        delete emailData["_replyto"];
+        delete emailData["_template"];
+        delete emailData["_captcha"];
+        var emailResponse=await fetch("https://api.web3forms.com/submit",{
+          method:"POST",headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(emailData)
         });
         var emailResult=await emailResponse.json().catch(function(){return null;});
-        if(!emailResponse.ok||!emailResult||String(emailResult.success)!=="true"){
+        if(!emailResponse.ok||!emailResult||emailResult.success!==true){
           emailError=new Error(emailResult&&emailResult.message?emailResult.message:"Email submission failed");
         }
       }catch(fetchErr){ emailError=fetchErr; }
